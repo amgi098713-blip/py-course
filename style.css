@@ -1,0 +1,66 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f5f7fb;
+    color: #222;
+}
+header {
+    background: #1f4aa8;
+    color: white;
+    padding: 24px;
+    text-align: center;
+}
+main {
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 0 16px;
+}
+.card {
+    background: white;
+    border-radius: 12px;
+    padding: 18px;
+    margin-bottom: 16px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+.lesson-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 12px;
+}
+.lesson-link {
+    display: block;
+    background: white;
+    padding: 14px;
+    border-radius: 10px;
+    text-decoration: none;
+    color: #1f4aa8;
+    font-weight: bold;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+.lesson-link:hover {
+    background: #eaf1ff;
+}
+img {
+    max-width: 100%;
+    border-radius: 10px;
+}
+pre {
+    background: #111827;
+    color: #e5e7eb;
+    padding: 12px;
+    border-radius: 8px;
+    overflow-x: auto;
+    white-space: pre-wrap;
+}
+.back {
+    display: inline-block;
+    margin-top: 12px;
+    text-decoration: none;
+    color: white;
+    background: #1f4aa8;
+    padding: 10px 14px;
+    border-radius: 8px;
+}
+small {
+    color: #555;
+}
